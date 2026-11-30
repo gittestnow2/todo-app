@@ -1,4 +1,4 @@
-# Todp App
+# Todo App
 
 This is a new and exciting project!
 
